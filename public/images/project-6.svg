@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Eco Market">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3f8ee"/>
+      <stop offset="100%" stop-color="#f2f9d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg6)"/>
+  <rect x="90" y="65" width="620" height="350" rx="22" fill="#ffffff" stroke="#d5eadf" stroke-width="2"/>
+  <rect x="90" y="65" width="620" height="44" rx="22" fill="#1e4637"/>
+  <rect x="90" y="90" width="620" height="19" fill="#1e4637"/>
+  <circle cx="122" cy="87" r="6" fill="#ff7e7e"/>
+  <circle cx="144" cy="87" r="6" fill="#ffd479"/>
+  <circle cx="166" cy="87" r="6" fill="#75d9b5"/>
+  <text x="680" y="92" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9ff0cc">SHOP</text>
+  <rect x="130" y="145" width="235" height="22" rx="11" fill="#2a7b5a"/>
+  <rect x="130" y="182" width="190" height="13" rx="6" fill="#b4d4c6"/>
+  <rect x="130" y="208" width="220" height="13" rx="6" fill="#d3e7de"/>
+  <rect x="130" y="246" width="142" height="42" rx="12" fill="#2a7b5a"/>
+  <text x="201" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">В корзину</text>
+  <rect x="440" y="140" width="230" height="215" rx="18" fill="#edf9f2"/>
+  <path d="M510 295 C495 225, 550 175, 622 182 C618 250, 575 305, 510 295 Z" fill="#3eb489"/>
+  <path d="M512 293 L595 208" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <text x="130" y="362" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#202235">Eco Market</text>
+</svg>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест LocalStorage — ЛР №14</title>
+  <link rel="stylesheet" href="public/style.css">
+</head>
+<body>
+<main class="container section">
+  <h1>Демонстрация LocalStorage (Задание 02)</h1>
+  <p>Проверка методов <code>setItem</code>, <code>getItem</code>, <code>removeItem</code>, <code>key</code>, <code>length</code> и <code>clear</code> без изменения настроек основного сайта (используйте отдельный origin/порт для безопасного теста <code>clear()</code>).</p>
+  <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin:1rem 0;">
+    <button type="button" class="button button-primary" id="btn-set">setItem("demo", "42")</button>
+    <button type="button" class="button button-outline" id="btn-get">getItem("demo")</button>
+    <button type="button" class="button button-outline" id="btn-missing">getItem("unknown")</button>
+    <button type="button" class="button button-outline" id="btn-keys">key() и length</button>
+    <button type="button" class="button button-outline" id="btn-remove">removeItem("demo")</button>
+    <button type="button" class="button button-outline" id="btn-clear">clear() (только тест)</button>
+  </div>
+  <pre id="storage-log" style="padding:1rem;border:1px solid var(--border);border-radius:12px;background:var(--white);min-height:140px;white-space:pre-wrap;"></pre>
+  <p><a href="index.html">← Вернуться на главную</a></p>
+</main>
+<script>
+  const logEl = document.getElementById("storage-log");
+  function writeLog(text) {
+    logEl.textContent += text + "\n";
+  }
+
+  document.getElementById("btn-set").addEventListener("click", () => {
+    localStorage.setItem("demo", "42");
+    writeLog('setItem("demo", "42") -> сохранено');
+  });
+
+  document.getElementById("btn-get").addEventListener("click", () => {
+    writeLog('getItem("demo") -> ' + JSON.stringify(localStorage.getItem("demo")));
+  });
+
+  document.getElementById("btn-missing").addEventListener("click", () => {
+    writeLog('getItem("unknown") -> ' + String(localStorage.getItem("unknown")));
+  });
+
+  document.getElementById("btn-keys").addEventListener("click", () => {
+    writeLog("length -> " + localStorage.length);
+    for (let i = 0; i < localStorage.length; i++) {
+      writeLog(`key(${i}) -> ${localStorage.key(i)}`);
+    }
+  });
+
+  document.getElementById("btn-remove").addEventListener("click", () => {
+    localStorage.removeItem("demo");
+    writeLog('removeItem("demo") -> удалено');
+  });
+
+  document.getElementById("btn-clear").addEventListener("click", () => {
+    localStorage.clear();
+    writeLog("clear() -> хранилище очищено для текущего origin");
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Sneaker Drop">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe7ef"/>
+      <stop offset="100%" stop-color="#e8e4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg8)"/>
+  <rect x="90" y="65" width="620" height="350" rx="22" fill="#ffffff" stroke="#e9dcf0" stroke-width="2"/>
+  <rect x="90" y="65" width="620" height="44" rx="22" fill="#231f38"/>
+  <rect x="90" y="90" width="620" height="19" fill="#231f38"/>
+  <circle cx="122" cy="87" r="6" fill="#ff7e7e"/>
+  <circle cx="144" cy="87" r="6" fill="#ffd479"/>
+  <circle cx="166" cy="87" r="6" fill="#75d9b5"/>
+  <text x="680" y="92" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ff9cc2">SHOP</text>
+  <rect x="130" y="142" width="320" height="170" rx="18" fill="#f7f4ff"/>
+  <path d="M175 268 Q230 220 275 205 L312 232 Q365 235 410 262 L410 282 L175 282 Z" fill="#7455e8"/>
+  <rect x="175" y="274" width="235" height="12" rx="6" fill="#e8558c"/>
+  <rect x="475" y="148" width="195" height="22" rx="11" fill="#202235"/>
+  <rect x="475" y="186" width="150" height="14" rx="7" fill="#c7c4dc"/>
+  <rect x="475" y="216" width="46" height="36" rx="10" fill="#f2efff"/>
+  <text x="498" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#7455e8">41</text>
+  <rect x="530" y="216" width="46" height="36" rx="10" fill="#7455e8"/>
+  <text x="553" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">42</text>
+  <rect x="585" y="216" width="46" height="36" rx="10" fill="#f2efff"/>
+  <text x="608" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#7455e8">43</text>
+  <text x="130" y="362" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#202235">Sneaker Drop</text>
+</svg>

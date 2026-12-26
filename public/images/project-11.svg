@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Weather Board">
+  <defs>
+    <linearGradient id="bg11" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dff0ff"/>
+      <stop offset="100%" stop-color="#fff0d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg11)"/>
+  <rect x="90" y="65" width="620" height="350" rx="22" fill="#ffffff" stroke="#dce7f4" stroke-width="2"/>
+  <rect x="90" y="65" width="620" height="44" rx="22" fill="#243a59"/>
+  <rect x="90" y="90" width="620" height="19" fill="#243a59"/>
+  <circle cx="122" cy="87" r="6" fill="#ff7e7e"/>
+  <circle cx="144" cy="87" r="6" fill="#ffd479"/>
+  <circle cx="166" cy="87" r="6" fill="#75d9b5"/>
+  <text x="680" y="92" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#b7dcff">APP</text>
+  <rect x="130" y="140" width="540" height="170" rx="18" fill="#eef6ff"/>
+  <circle cx="235" cy="212" r="36" fill="#ffca57"/>
+  <rect x="215" y="220" width="95" height="36" rx="18" fill="#ffffff"/>
+  <circle cx="248" cy="220" r="22" fill="#ffffff"/>
+  <circle cx="282" cy="224" r="18" fill="#ffffff"/>
+  <text x="360" y="232" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#202235">+22°</text>
+  <text x="362" y="266" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#737588">Бишкек · Переменная облачность</text>
+  <text x="130" y="362" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#202235">Weather Board</text>
+</svg>

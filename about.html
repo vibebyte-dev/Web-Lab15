@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Обо мне — учебный проект Growing Landing, лекция №6">
+    <title>Обо мне — Growing Landing</title>
+    <link rel="icon" type="image/svg+xml" href="public/webstorm-icon-logo.svg">
+    <link rel="stylesheet" href="public/style.css">
+    <script src="src/script.js" defer></script>
+</head>
+<body>
+<header class="header" id="top">
+    <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span class="brand-dot">.</span>dev</a>
+        <input class="nav-toggle" type="checkbox" id="nav-toggle">
+        <label class="burger" for="nav-toggle"
+               aria-label="Открыть или закрыть меню"><span></span><span></span><span></span></label>
+        <nav class="nav" aria-label="Основная навигация">
+            <a href="index.html#about">Обо мне</a><a href="index.html#services">Услуги</a><a href="index.html#projects">Проекты</a><a href="index.html#contact">Контакты</a>
+        </nav>
+        <a class="header-cta" href="index.html#contact">Обсудить проект <span>↗</span></a>
+    </div>
+</header>
+
+<main>
+    <div class="container" style="padding-top:2.5rem">
+        <a class="button button-outline" href="index.html">← На главную</a>
+    </div>
+
+    <section class="section container" id="profile" aria-labelledby="profile-title">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">Лекция №6 / Обо мне</p>
+                <h2 id="profile-title">Познакомьтесь <em>поближе.</em></h2>
+            </div>
+            <p class="section-intro">Все данные на этой странице выводит JavaScript: имя, профессия, город и описание
+                хранятся в переменных, а не прописаны вручную в HTML.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-panel">
+                <div class="panel-icon">🧑‍💻</div>
+                <h3 id="profile-name">Загрузка данных…</h3>
+                <p id="profile-role">—</p>
+                <div class="pill-row">
+                    <span id="profile-city">—</span>
+                    <span id="profile-age">—</span>
+                    <span id="profile-status">—</span>
+                </div>
+                <p class="about-next" id="profile-bio">Моя профессия</p>
+            </div>
+            <aside class="learning-panel">
+                <p class="learning-caption">Строки: до и после обработки</p>
+                <p id="name-length">Длина имени: —</p>
+                <p id="site-name-upper">—</p>
+                <p id="role-lower">—</p>
+                <div class="progress-label"><strong>Предложения о себе</strong><span>JS</span></div>
+                <p id="sentence-concat" style="margin-top:.6rem">—</p>
+                <p id="sentence-template">—</p>
+            </aside>
+        </div>
+    </section>
+
+    <section class="section section-soft" id="about-stats">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">Моя статистика</p>
+                    <h2>Мой путь <em>в цифрах.</em></h2>
+                </div>
+                <p class="section-intro">Все значения рассчитаны арифметическими операторами JavaScript и выведены
+                    на страницу через querySelector() и textContent.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><strong id="stat-completed">—</strong><span>Завершено проектов</span></div>
+                <div class="stat-card"><strong id="stat-new">—</strong><span>Новых проектов</span></div>
+                <div class="stat-card"><strong id="stat-total">—</strong><span>Всего проектов</span></div>
+                <div class="stat-card"><strong id="stat-months">—</strong><span>Месяцев обучения</span></div>
+                <div class="stat-card"><strong id="stat-average">—</strong><span>Среднее в месяц</span></div>
+                <div class="stat-card"><strong id="stat-remainder">—</strong><span>Остаток от деления</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container" id="diagnostics">
+        <div class="section-heading">
+            <div>
+                <p class="section-label">Проверка и диагностика</p>
+                <h2>Типы <em>данных.</em></h2>
+            </div>
+            <p class="section-intro">Результаты typeof и преобразования типов — полностью в консоли браузера (F12),
+                а ключевые выводы показаны и здесь.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-panel">
+                <h3>typeof переменных</h3>
+                <p id="diag-typeof-name">—</p>
+                <p id="diag-typeof-age">—</p>
+                <p id="diag-typeof-student">—</p>
+            </div>
+            <aside class="learning-panel">
+                <p class="learning-caption">Преобразование типов</p>
+                <p id="diag-concat-result">—</p>
+                <p id="diag-number-result">—</p>
+                <p id="diag-nan-result">—</p>
+            </aside>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">G</span> grow<span
+            class="brand-dot">.</span>dev</a><span>Учебный проект · Growing Landing</span><a href="index.html">Наверх ↑</a>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Budget Tracker">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dff6ef"/>
+      <stop offset="100%" stop-color="#ece8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg10)"/>
+  <rect x="90" y="65" width="620" height="350" rx="22" fill="#ffffff" stroke="#dce8ee" stroke-width="2"/>
+  <rect x="90" y="65" width="620" height="44" rx="22" fill="#1e2d3b"/>
+  <rect x="90" y="90" width="620" height="19" fill="#1e2d3b"/>
+  <circle cx="122" cy="87" r="6" fill="#ff7e7e"/>
+  <circle cx="144" cy="87" r="6" fill="#ffd479"/>
+  <circle cx="166" cy="87" r="6" fill="#75d9b5"/>
+  <text x="680" y="92" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#8df0c8">APP</text>
+  <rect x="130" y="142" width="330" height="168" rx="16" fill="#f7f8fc"/>
+  <rect x="165" y="232" width="36" height="58" rx="8" fill="#c9beff"/>
+  <rect x="220" y="198" width="36" height="92" rx="8" fill="#7455e8"/>
+  <rect x="275" y="214" width="36" height="76" rx="8" fill="#51cba2"/>
+  <rect x="330" y="172" width="36" height="118" rx="8" fill="#7455e8"/>
+  <rect x="385" y="188" width="36" height="102" rx="8" fill="#51cba2"/>
+  <rect x="485" y="142" width="185" height="168" rx="16" fill="#f4f1ff"/>
+  <circle cx="577" cy="226" r="54" fill="none" stroke="#dfd8ff" stroke-width="18"/>
+  <circle cx="577" cy="226" r="54" fill="none" stroke="#7455e8" stroke-width="18" stroke-dasharray="220 120" stroke-linecap="round"/>
+  <text x="130" y="362" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#202235">Budget Tracker</text>
+</svg>

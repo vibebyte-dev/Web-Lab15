@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Travel Kyrgyz">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3f3ff"/>
+      <stop offset="100%" stop-color="#d8f4ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg2)"/>
+  <circle cx="655" cy="115" r="95" fill="#ffd98a" opacity="0.5"/>
+  <rect x="90" y="65" width="620" height="350" rx="22" fill="#ffffff" stroke="#d4e6f2" stroke-width="2"/>
+  <rect x="90" y="65" width="620" height="44" rx="22" fill="#1f3b5c"/>
+  <rect x="90" y="90" width="620" height="19" fill="#1f3b5c"/>
+  <circle cx="122" cy="87" r="6" fill="#ff7e7e"/>
+  <circle cx="144" cy="87" r="6" fill="#ffd479"/>
+  <circle cx="166" cy="87" r="6" fill="#75d9b5"/>
+  <text x="680" y="92" text-anchor="end" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#b7dcff">LANDING</text>
+  <rect x="130" y="140" width="540" height="165" rx="18" fill="#d9efff"/>
+  <circle cx="595" cy="185" r="24" fill="#ffcf6e"/>
+  <polygon points="165,305 285,175 405,305" fill="#5e7ce2"/>
+  <polygon points="310,305 455,160 605,305" fill="#3b5cc4"/>
+  <polygon points="415,200 455,160 495,200 470,192 455,204 440,192" fill="#ffffff"/>
+  <rect x="130" y="282" width="540" height="23" rx="10" fill="#51cba2" opacity="0.65"/>
+  <text x="130" y="356" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#202235">Travel Kyrgyz</text>
+  <rect x="530" y="330" width="140" height="40" rx="12" fill="#7455e8"/>
+  <text x="600" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Маршруты</text>
+</svg>
